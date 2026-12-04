@@ -1,51 +1,33 @@
-# Preview this website on GitHub
+# Fix GitHub Pages preview
 
-Deployments failed with **404** until GitHub Pages is turned on. Use **Option A** first; if it still fails, use **Option B**.
+Your **`gh-pages` branch is already published** (green workflow). You only need to **connect it in Settings once**.
 
----
+## Do this now (about 30 seconds)
 
-## Option A — GitHub Actions (recommended)
+1. Open: **https://github.com/SureshBattula1/PortfolioHub/settings/pages**
 
-1. Open: https://github.com/SureshBattula1/PortfolioHub/settings/pages  
+2. Under **Build and deployment** → **Source**, choose **Deploy from a branch** (not GitHub Actions).
 
-2. **Build and deployment** → **Source** → select **GitHub Actions**.  
-   (If you don’t see this, save any change on the Pages screen first, then refresh.)
+3. Set:
+   - **Branch:** `gh-pages`
+   - **Folder:** `/ (root)`
+4. Click **Save**.
 
-3. Open: https://github.com/SureshBattula1/PortfolioHub/actions/workflows/deploy-pages.yml  
+5. Wait 1–2 minutes, then open your site:
 
-4. **Run workflow** → branch `main` → **Run workflow**.
+   ### **https://sureshbattula1.github.io/PortfolioHub/**
 
-5. When green, your site is:  
-   **https://sureshbattula1.github.io/PortfolioHub/**
+Use your phone or laptop browser. Swipe slides, tap **Slides**, download **↓ PPT** if needed.
 
----
-
-## Option B — Deploy from branch (if Option A still fails)
-
-1. Open Actions: https://github.com/SureshBattula1/PortfolioHub/actions/workflows/publish-gh-pages-branch.yml  
-
-2. **Run workflow** on `main` (creates/updates the `gh-pages` branch).
-
-3. Open: https://github.com/SureshBattula1/PortfolioHub/settings/pages  
-
-4. **Source** → **Deploy from a branch**  
-   - Branch: **`gh-pages`**  
-   - Folder: **`/ (root)`**  
-   - **Save**
-
-5. Wait 1–2 minutes, then open:  
-   **https://sureshbattula1.github.io/PortfolioHub/**
+> **Private repo:** Stay signed in to GitHub as **SureshBattula1**. If Pages does not appear, you may need **GitHub Pro** for private Pages, or set the repository to **Public**.
 
 ---
 
-## Private repository note
+## After that
 
-This repo is **private**. You must be **signed in to GitHub**.  
-If Pages never appears, your account may need **GitHub Pro** for private-repo Pages, or make the repository **public** under Settings → General → Danger zone.
+Every push to `main` runs **Deploy site to GitHub Pages** and updates `gh-pages` automatically.
 
----
-
-## Local preview (no GitHub)
+## Local preview
 
 ```bash
 python3 -m http.server 8765

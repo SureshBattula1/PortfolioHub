@@ -1,6 +1,6 @@
-name: Publish gh-pages branch (fallback)
+name: Deploy site to GitHub Pages
 
-# Use when Actions deploy fails: Settings → Pages → Deploy from branch → gh-pages → /
+# After first run: Settings → Pages → Deploy from branch → gh-pages → / (root)
 
 on:
   push:
@@ -11,7 +11,7 @@ permissions:
   contents: write
 
 jobs:
-  publish:
+  deploy:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -24,7 +24,7 @@ jobs:
           cp -r assets site/
           cp BigBridz_School_Management_Demo_Responsive.pptx site/
 
-      - name: Push to gh-pages branch
+      - name: Publish to gh-pages branch
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
