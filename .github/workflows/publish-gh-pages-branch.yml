@@ -1,0 +1,33 @@
+name: Publish gh-pages branch (fallback)
+
+# Use when Actions deploy fails: Settings → Pages → Deploy from branch → gh-pages → /
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build static site
+        run: |
+          mkdir -p site
+          cp index.html styles.css app.js manifest.webmanifest .nojekyll site/
+          cp -r assets site/
+          cp BigBridz_School_Management_Demo_Responsive.pptx site/
+
+      - name: Push to gh-pages branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./site
+          publish_branch: gh-pages
+          force_orphan: true

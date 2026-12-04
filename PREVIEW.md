@@ -1,28 +1,49 @@
 # Preview this website on GitHub
 
-## One-time setup (about 30 seconds)
+Deployments failed with **404** until GitHub Pages is turned on. Use **Option A** first; if it still fails, use **Option B**.
 
-1. Open **Pages settings**:  
-   https://github.com/SureshBattula1/PortfolioHub/settings/pages
+---
 
-2. Under **Build and deployment** → **Source**, choose **GitHub Actions**.
+## Option A — GitHub Actions (recommended)
 
-3. Go to **Actions**:  
-   https://github.com/SureshBattula1/PortfolioHub/actions/workflows/deploy-pages.yml
+1. Open: https://github.com/SureshBattula1/PortfolioHub/settings/pages  
 
-4. Click **Run workflow** → **Run workflow** (on branch `main`).
+2. **Build and deployment** → **Source** → select **GitHub Actions**.  
+   (If you don’t see this, save any change on the Pages screen first, then refresh.)
 
-5. When the run is green, return to **Settings → Pages**. You’ll see the live URL, usually:
+3. Open: https://github.com/SureshBattula1/PortfolioHub/actions/workflows/deploy-pages.yml  
 
+4. **Run workflow** → branch `main` → **Run workflow**.
+
+5. When green, your site is:  
    **https://sureshbattula1.github.io/PortfolioHub/**
 
-Open that link on your **phone or laptop** to preview the presentation.
+---
 
-> This repository is **private**. You (and collaborators) must be **signed in to GitHub** to view Pages on a private repo.
+## Option B — Deploy from branch (if Option A still fails)
 
-## Automatic deploys
+1. Open Actions: https://github.com/SureshBattula1/PortfolioHub/actions/workflows/publish-gh-pages-branch.yml  
 
-Every push to `main` runs the deploy workflow again.
+2. **Run workflow** on `main` (creates/updates the `gh-pages` branch).
+
+3. Open: https://github.com/SureshBattula1/PortfolioHub/settings/pages  
+
+4. **Source** → **Deploy from a branch**  
+   - Branch: **`gh-pages`**  
+   - Folder: **`/ (root)`**  
+   - **Save**
+
+5. Wait 1–2 minutes, then open:  
+   **https://sureshbattula1.github.io/PortfolioHub/**
+
+---
+
+## Private repository note
+
+This repo is **private**. You must be **signed in to GitHub**.  
+If Pages never appears, your account may need **GitHub Pro** for private-repo Pages, or make the repository **public** under Settings → General → Danger zone.
+
+---
 
 ## Local preview (no GitHub)
 
