@@ -1,7 +1,7 @@
 {
-  "name": "BigBridz School Management Demo",
-  "short_name": "BigBridz Demo",
-  "description": "Mobile-friendly explained demo — 18 slides for BigBridz school ERP.",
+  "name": "BigBridz School",
+  "short_name": "BigBridz School",
+  "description": "Campus management for all — computer and phone. 12-slide explained demo.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#0f2f70",

@@ -1,22 +1,16 @@
 (function () {
   const SLIDE_TITLES = [
-    "School Management System",
-    "What is BigBridz?",
-    "Why schools need this",
-    "How the system works",
-    "What the product covers",
-    "Student journey",
-    "Homework & assignments",
-    "Student groups",
-    "Attendance & timetable",
-    "Holidays, events & leaves",
-    "Communications",
-    "Fees & finance",
-    "Exams & progress cards",
-    "Transport, library & ID",
-    "Security & roles",
-    "Capability list",
-    "Live demo script",
+    "BigBridz School",
+    "One system for all",
+    "Who it is for",
+    "People & records",
+    "Academics & campus",
+    "Daily school life",
+    "Messages & control",
+    "On the phone",
+    "Built for real schools",
+    "Security you can trust",
+    "Why schools choose it",
     "Thank you",
   ];
 
@@ -62,7 +56,7 @@
     const label = index + 1 + " / " + total;
     counter.textContent = label;
     mCounter.textContent = label;
-    toolbarTitle.textContent = SLIDE_TITLES[index] || "BigBridz Demo";
+    toolbarTitle.textContent = SLIDE_TITLES[index] || "BigBridz School";
 
     prevBtn.disabled = index === 0;
     nextBtn.disabled = index === total - 1;
@@ -101,14 +95,9 @@
 
   fullscreenBtn.addEventListener("click", async () => {
     try {
-      if (!document.fullscreenElement) {
-        await document.documentElement.requestFullscreen();
-      } else {
-        await document.exitFullscreen();
-      }
-    } catch (_) {
-      /* unsupported */
-    }
+      if (!document.fullscreenElement) await document.documentElement.requestFullscreen();
+      else await document.exitFullscreen();
+    } catch (_) {}
   });
 
   document.addEventListener("keydown", (e) => {
@@ -128,24 +117,14 @@
 
   let touchStartX = 0;
   const viewport = document.querySelector(".slide-viewport");
-  viewport.addEventListener(
-    "touchstart",
-    (e) => {
-      touchStartX = e.changedTouches[0].screenX;
-    },
-    { passive: true }
-  );
-  viewport.addEventListener(
-    "touchend",
-    (e) => {
-      if (slideMenu.classList.contains("open")) return;
-      const dx = e.changedTouches[0].screenX - touchStartX;
-      if (Math.abs(dx) < 50) return;
-      if (dx < 0) goTo(index + 1);
-      else goTo(index - 1);
-    },
-    { passive: true }
-  );
+  viewport.addEventListener("touchstart", (e) => { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
+  viewport.addEventListener("touchend", (e) => {
+    if (slideMenu.classList.contains("open")) return;
+    const dx = e.changedTouches[0].screenX - touchStartX;
+    if (Math.abs(dx) < 50) return;
+    if (dx < 0) goTo(index + 1);
+    else goTo(index - 1);
+  }, { passive: true });
 
   goTo(0);
 })();

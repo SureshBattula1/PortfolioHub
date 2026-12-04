@@ -3,646 +3,288 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="description" content="BigBridz School Management System — mobile-friendly explained demo. Swipe through 18 slides on phone, tablet, or desktop." />
-  <meta name="theme-color" content="#0f2f70" />
+  <meta name="description" content="BigBridz School — complete campus management on computer and phone. For owners, principals, teachers, parents, and drivers." />
+  <meta name="theme-color" content="#0c2447" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-title" content="BigBridz Demo" />
-  <title>BigBridz School Management — Explained Demo</title>
+  <meta name="apple-mobile-web-app-title" content="BigBridz School" />
+  <title>BigBridz School — Campus Management</title>
   <link rel="stylesheet" href="styles.css" />
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="icon" href="assets/logo.jpg" type="image/jpeg" />
 </head>
 <body>
   <div class="deck-shell">
-    <header class="deck-toolbar" role="toolbar" aria-label="Presentation controls">
-      <button type="button" class="icon-btn" id="menuBtn" aria-label="Open slide list" aria-expanded="false">☰</button>
-      <span class="toolbar-title" id="toolbarTitle">BigBridz Demo</span>
-      <span id="slideCounter" aria-live="polite">1 / 18</span>
+    <header class="deck-toolbar" role="toolbar">
+      <button type="button" class="icon-btn" id="menuBtn" aria-label="Slides" aria-expanded="false">☰</button>
+      <span class="toolbar-title" id="toolbarTitle">BigBridz School</span>
+      <span id="slideCounter">1 / 12</span>
       <div class="toolbar-actions">
-        <a class="icon-btn download-link" href="BigBridz_School_Management_Demo_Responsive.pptx" download title="Download PowerPoint">↓ PPT</a>
-        <button type="button" class="icon-btn" id="fullscreenBtn" aria-label="Fullscreen" title="Fullscreen">⛶</button>
-        <button type="button" id="prevBtn" aria-label="Previous slide">←</button>
-        <button type="button" id="nextBtn" aria-label="Next slide">→</button>
+        <a class="icon-btn download-link" href="BigBridz_School_Management_Demo_Responsive.pptx" download>↓ PPT</a>
+        <button type="button" class="icon-btn" id="fullscreenBtn" aria-label="Fullscreen">⛶</button>
+        <button type="button" id="prevBtn" aria-label="Previous">←</button>
+        <button type="button" id="nextBtn" aria-label="Next">→</button>
       </div>
     </header>
 
-    <aside class="slide-menu" id="slideMenu" aria-hidden="true" aria-label="Slides">
-      <div class="slide-menu-head">
-        <strong>All slides</strong>
-        <button type="button" id="closeMenuBtn" aria-label="Close menu">×</button>
-      </div>
+    <aside class="slide-menu" id="slideMenu" aria-hidden="true">
+      <div class="slide-menu-head"><strong>All slides</strong><button type="button" id="closeMenuBtn" aria-label="Close">×</button></div>
       <ol class="slide-menu-list" id="slideMenuList"></ol>
     </aside>
     <div class="menu-backdrop" id="menuBackdrop" hidden></div>
 
     <main class="slide-viewport">
-      <div class="slide-frame" id="slideFrame">
-        <!-- Slide 1 -->
-        <article class="slide title-slide active" data-slide="1" aria-label="Title">
+      <div class="slide-frame">
+        <!-- 1 Title -->
+        <article class="slide title-slide active">
           <div class="slide-body">
-            <img class="hero-logo" src="assets/logo.jpg" alt="BigBridz logo" width="220" height="88" />
-            <h1>School Management System</h1>
-            <p class="tagline">How the product works — explained end to end</p>
-            <div class="badges">
-              <span class="badge">Multi-Branch</span>
-              <span class="badge">EDU ERP</span>
+            <img class="hero-logo" src="assets/logo.jpg" alt="BigBridz" width="200" height="80" />
+            <h1>BigBridz School</h1>
+            <p class="lead">Everything your school and every campus needs — in one place, on the computer and on the phone.</p>
+            <div class="pill-row">
+              <span class="pill">Multi-campus groups</span>
+              <span class="pill">Office + classroom + home</span>
+              <span class="pill">All roles</span>
             </div>
-            <p class="company">BigBridz Pvt Ltd</p>
+            <p style="font-size:0.85rem;opacity:0.9;margin:0.5rem 0 0">Owners · principals · teachers · office · accounts · parents · students · drivers</p>
+            <div class="trust-bar">
+              Security families can ask about: <strong>who can sign in</strong>, <strong>who sees a child’s record</strong>, and <strong>who can change marks or money</strong> — enforced on screen and in the system.
+            </div>
+            <p class="quote-line">The school runs in the open. Family information stays private.</p>
           </div>
-          <footer class="slide-footer">
-            <img class="footer-logo" src="assets/logo.jpg" alt="" />
-            <span class="footer-text">BigBridz | School Management System | Explained Demo</span>
-            <span class="page-num">1 / 18</span>
-          </footer>
+          <footer class="slide-foot"><img src="assets/logo.jpg" alt="" /><span>BigBridz School · Campus management for all</span><span class="num">1 / 12</span></footer>
         </article>
 
-        <!-- Slide 2 -->
-        <article class="slide" data-slide="2">
-          <header class="slide-header with-logo">
-            <img class="logo" src="assets/logo.jpg" alt="BigBridz" />
-            <div>
-              <h2>What is BigBridz?</h2>
-              <p class="subtitle">A simple explanation of the product</p>
-            </div>
+        <!-- 2 One system -->
+        <article class="slide">
+          <header class="slide-head">
+            <p class="eyebrow">End-to-end</p>
+            <h2>One school system — not five different tools</h2>
+            <p class="sub">From first enquiry to the last bus — same data on every campus you run.</p>
           </header>
           <div class="slide-body">
-            <div class="grasp-point">
-              <strong>Key grasp</strong>
-              One student profile powers every module — attendance, fees, exams, transport, library, and messages all read the same record, so data is entered once and reused everywhere.
-            </div>
-            <div class="grid grid-4">
-              <div class="card">
-                <div class="card-head blue">School Admins</div>
-                <div class="card-body">
-                  <strong>E2E:</strong> Setup branch → users &amp; roles → fee rules → promotions → dashboards &amp; exports.
-                  <ul class="compact">
-                    <li>Multi-branch control, imports, global search</li>
-                    <li>Approve promotions, branch transfers, waivers</li>
-                    <li>Audit who changed fees, marks, or profiles</li>
-                  </ul>
-                </div>
-              </div>
-              <div class="card">
-                <div class="card-head orange">Teachers</div>
-                <div class="card-body">
-                  <strong>E2E:</strong> Timetable → attendance → homework → marks → class communication.
-                  <ul class="compact">
-                    <li>Mark daily attendance; trigger absentee alerts</li>
-                    <li>Target assignments by class, section, or group</li>
-                    <li>Enter exam marks tied to progress-card PDF</li>
-                  </ul>
-                </div>
-              </div>
-              <div class="card">
-                <div class="card-head blue">Operations</div>
-                <div class="card-body">
-                  <strong>E2E:</strong> Routes &amp; library catalog → daily transactions → fees/links → parent alerts.
-                  <ul class="compact">
-                    <li>Transport live boarding, driver portal, vehicle tracking</li>
-                    <li>Library issue/return, fines, overdue reminders</li>
-                    <li>ID card issue, verify desk scan, print PDF</li>
-                  </ul>
-                </div>
-              </div>
-              <div class="card">
-                <div class="card-head orange">Parents / Students</div>
-                <div class="card-body">
-                  <strong>E2E:</strong> Alerts in app + SMS/WhatsApp → fee PDF → progress card → calendar.
-                  <ul class="compact">
-                    <li>Homework due dates and submission status</li>
-                    <li>Fee dues, receipts, and statement download</li>
-                    <li>Holidays, events, leave status on one timeline</li>
-                  </ul>
-                </div>
-              </div>
+            <div class="insight"><strong>Key point</strong> Admissions, students, timetable, exams, fees, library, messages, and transport share one student record per campus and across your school group.</div>
+            <ul class="check-list">
+              <li><strong>Office staff</strong> work on the computer; <strong>teachers, parents, students, and drivers</strong> use the phone — same system, different screens.</li>
+              <li>Each person sees <strong>only their work</strong>: teachers do not open accounts; parents do not see other children.</li>
+              <li><strong>One school group</strong> can run many campuses — each campus keeps its own data, under one controlled login family.</li>
+              <li>No copying names between a fee sheet, a WhatsApp list, and an attendance register.</li>
+            </ul>
+            <h3 class="campus-tag" style="margin-top:0.75rem">E2E flow</h3>
+            <div class="e2e-strip">
+              <div class="e2e-row"><b>Enquiry</b><span>Admission → enrolled student on a campus → class &amp; fees &amp; bus assigned.</span></div>
+              <div class="e2e-row"><b>School day</b><span>Timetable → attendance → homework &amp; exams → notices as needed.</span></div>
+              <div class="e2e-row"><b>Year end</b><span>Promotion to next grade with fee check → new academic year stays separate.</span></div>
             </div>
           </div>
-          <footer class="slide-footer">
-            <img class="footer-logo" src="assets/logo.jpg" alt="" />
-            <span class="footer-text">BigBridz | School Management System | Explained Demo</span>
-            <span class="page-num">2 / 18</span>
-          </footer>
+          <footer class="slide-foot"><img src="assets/logo.jpg" alt="" /><span>BigBridz School</span><span class="num">2 / 12</span></footer>
         </article>
 
-        <!-- Slide 3 -->
-        <article class="slide" data-slide="3">
-          <header class="slide-header with-logo">
-            <img class="logo" src="assets/logo.jpg" alt="BigBridz" />
-            <div>
-              <h2>Why schools need this</h2>
-              <p class="subtitle">The problem we solve — explained</p>
-            </div>
+        <!-- 3 Who -->
+        <article class="slide">
+          <header class="slide-head">
+            <p class="eyebrow">Roles</p>
+            <h2>Management for everyone on campus</h2>
+            <p class="sub">Each role gets a purpose-built path — not one cluttered screen for all.</p>
           </header>
           <div class="slide-body">
-            <div class="compare">
-              <div class="compare-col without">
-                <h3>Without BigBridz</h3>
-                <ul>
-                  <li>Attendance is marked in one sheet, fees in another, exams in another.</li>
-                  <li>Homework and holiday notices are sent manually on WhatsApp groups.</li>
-                  <li>Staff waste time searching for student data across files.</li>
-                  <li>Branch transfers and promotions are error-prone.</li>
-                  <li>Parents get late or inconsistent updates.</li>
-                  <li>No clear audit of who changed what.</li>
-                </ul>
-              </div>
-              <div class="compare-col with">
-                <h3>With BigBridz</h3>
-                <ul>
-                  <li>One student record drives attendance, fees, exams, transport, and library.</li>
-                  <li>Homework, holiday alerts, and fee reminders are sent from the same platform.</li>
-                  <li>Global search finds people and records instantly.</li>
-                  <li>Promotions and branch transfers follow a controlled workflow.</li>
-                  <li>Parents receive timely SMS / WhatsApp and in-app notifications.</li>
-                  <li>Roles + audit logs keep every action accountable.</li>
-                </ul>
-              </div>
+            <div class="grid-3">
+              <div class="role-card"><strong>School owner / group</strong><span>All campuses; safe “step into” one school and step back to the group view.</span></div>
+              <div class="role-card orange"><strong>Principal / campus head</strong><span>Full day-to-day of one campus: people, academics, fees, and messages.</span></div>
+              <div class="role-card"><strong>Teacher</strong><span>My classes, attendance, homework, timetable, leave — in class and on phone.</span></div>
+              <div class="role-card orange"><strong>Office staff</strong><span>Admissions desk, library desk, notices, uploads, student search.</span></div>
+              <div class="role-card"><strong>Accounts</strong><span>Fee plans, collection, receipts, bills, and school income/expense with approval.</span></div>
+              <div class="role-card orange"><strong>Parent &amp; student</strong><span>My child only: results, timetable, bus, fees, circulars.</span></div>
+              <div class="role-card" style="grid-column:1/-1;max-width:420px;margin:0 auto"><strong>Driver</strong><span>Today’s route, boarding list, and the trip — not the rest of the school.</span></div>
             </div>
           </div>
-          <footer class="slide-footer">
-            <img class="footer-logo" src="assets/logo.jpg" alt="" />
-            <span class="footer-text">BigBridz | School Management System | Explained Demo</span>
-            <span class="page-num">3 / 18</span>
-          </footer>
+          <footer class="slide-foot"><img src="assets/logo.jpg" alt="" /><span>BigBridz School</span><span class="num">3 / 12</span></footer>
         </article>
 
-        <!-- Slide 4 -->
-        <article class="slide" data-slide="4">
-          <header class="slide-header with-logo">
-            <img class="logo" src="assets/logo.jpg" alt="BigBridz" />
-            <div>
-              <h2>How the system works</h2>
-              <p class="subtitle">Architecture explained in plain language</p>
-            </div>
+        <!-- 4 People -->
+        <article class="slide">
+          <header class="slide-head">
+            <p class="eyebrow">Module · People</p>
+            <h2>People &amp; records on every campus</h2>
+            <p class="sub">Who is in the school — and how you find them in seconds.</p>
           </header>
           <div class="slide-body">
-            <div class="grasp-point"><strong>Key grasp</strong> Angular = what users see; Laravel = rules &amp; data; gateways = parent reach. Same request flows through all three on every feature.</div>
-            <div class="e2e-flow">
-              <div class="e2e-row"><span>Login</span><span>Token issued; role + permissions + branch list loaded to UI.</span></div>
-              <div class="e2e-row"><span>Action</span><span>Teacher/admin completes task (e.g. mark absent, collect fee).</span></div>
-              <div class="e2e-row"><span>API</span><span>Laravel validates permission, branch, business rules; writes DB.</span></div>
-              <div class="e2e-row"><span>Notify</span><span>Triggers in-app, SMS, or WhatsApp based on module rules.</span></div>
-              <div class="e2e-row"><span>Audit</span><span>Critical changes logged; dashboards &amp; PDFs read same data.</span></div>
+            <div class="grid-2">
+              <div class="tile"><h3><span class="dot"></span>Home / dashboard</h3><p>Today at a glance: attendance snapshot, exams ahead, items needing attention on this campus.</p><div class="e2e">Open day → act on alerts → drill to student or class</div></div>
+              <div class="tile"><h3><span class="dot"></span>Admissions</h3><p>Enquiry to enrolled student; track application status on the admissions desk.</p><div class="e2e">Enquiry → verify → admit → profile + class + parent contacts</div></div>
+              <div class="tile"><h3><span class="dot"></span>Students</h3><p>One file per child: class, section, photo, documents, bus, fees, printable progress card.</p><div class="e2e">All modules read this file — no re-typing</div></div>
+              <div class="tile"><h3><span class="dot"></span>Teachers &amp; staff</h3><p>Role, subjects, class-teacher duty, photo, documents — tied to timetable and attendance.</p><div class="e2e">Staff record → periods on timetable → attendance duty</div></div>
+              <div class="tile"><h3><span class="dot"></span>Groups</h3><p>Activity batch, remedial set, sports team — reused for homework and messages.</p><div class="e2e">Create group → add members → target work or SMS</div></div>
+              <div class="tile"><h3><span class="dot"></span>Global search</h3><p>Find any student, teacher, or staff member across the campus in seconds.</p><div class="e2e">Search → open profile → linked fees, bus, marks</div></div>
             </div>
           </div>
-          <footer class="slide-footer">
-            <img class="footer-logo" src="assets/logo.jpg" alt="" />
-            <span class="footer-text">BigBridz | School Management System | Explained Demo</span>
-            <span class="page-num">4 / 18</span>
-          </footer>
+          <footer class="slide-foot"><img src="assets/logo.jpg" alt="" /><span>BigBridz School</span><span class="num">4 / 12</span></footer>
         </article>
 
-        <!-- Slide 5 -->
-        <article class="slide" data-slide="5">
-          <header class="slide-header with-logo">
-            <img class="logo" src="assets/logo.jpg" alt="BigBridz" />
-            <div>
-              <h2>What the product covers</h2>
-              <p class="subtitle">All major modules — what each one is for</p>
-            </div>
+        <!-- 5 Academics -->
+        <article class="slide">
+          <header class="slide-head">
+            <p class="eyebrow">Module · Academics</p>
+            <h2>Academics &amp; campus structure</h2>
+            <p class="sub">How each campus is organised and how the week runs.</p>
           </header>
           <div class="slide-body">
-            <div class="grasp-point"><strong>Key grasp</strong> Six module families connect in order: setup structure → run the school day → collect money → inform parents → operate campus → govern with roles &amp; audit.</div>
-            <div class="grid grid-3">
-              <div class="card"><div class="card-head navy">People &amp; Setup</div><div class="card-body"><strong>E2E:</strong> Branch → grades/sections/subjects → admit student → assign teacher → optional groups.<ul class="compact"><li>Admissions &amp; full student profile</li><li>Teachers, departments, timetables inputs</li><li>Groups for homework, SMS, events</li></ul></div></div>
-              <div class="card"><div class="card-head blue">Daily Academics</div><div class="card-body"><strong>E2E:</strong> Timetable → attendance (+ notify) → homework → exams → promotion preview.<ul class="compact"><li>Absentee parent alerts</li><li>Assignments with class/section/group target</li><li>Marks → progress-card PDF</li></ul></div></div>
-              <div class="card"><div class="card-head orange">Money &amp; Records</div><div class="card-body"><strong>E2E:</strong> Fee types → structure by grade → dues per student → collect → invoice/PDF.<ul class="compact"><li>Waive/adjust dues; accounts ledger</li><li>Transport fee linkage</li><li>Branch transfer fee handling</li></ul></div></div>
-              <div class="card"><div class="card-head orange">Parent Reach</div><div class="card-body"><strong>E2E:</strong> Publish calendar item → preview audience → SMS/WhatsApp/in-app → delivery logs.<ul class="compact"><li>Holiday calendar + advance alerts</li><li>Events &amp; leave approvals</li><li>Campaigns for fees &amp; exams</li></ul></div></div>
-              <div class="card"><div class="card-head blue">Campus Ops</div><div class="card-body"><strong>E2E:</strong> Master data (route/book/ID) → daily transaction → fee or alert if needed.<ul class="compact"><li>Transport boarding &amp; tracking</li><li>Library fines &amp; stock audit</li><li>ID verify scan &amp; student view</li></ul></div></div>
-              <div class="card"><div class="card-head navy">Control Center</div><div class="card-body"><strong>E2E:</strong> Role login → permission check on every action → audit log → restore if mistake.<ul class="compact"><li>Dashboard KPIs per branch</li><li>Bulk import/export</li><li>Global search across modules</li></ul></div></div>
+            <div class="insight"><strong>Campus first</strong> Add branches, set capacity, keep each campus’s classes and data separate within the same school group.</div>
+            <div class="grid-2">
+              <div class="tile"><h3><span class="dot"></span>Classes &amp; sections</h3><ul><li>Grades, sections, subjects per section</li><li>Class teacher assigned</li></ul><div class="e2e">Structure → student placement → timetable &amp; fee plan</div></div>
+              <div class="tile"><h3><span class="dot"></span>Subjects &amp; departments</h3><ul><li>School subject master</li><li>Department grouping for teachers</li></ul></div>
+              <div class="tile"><h3><span class="dot"></span>Timetable</h3><ul><li>Normal Mon–Sat week</li><li><strong>One-day override</strong> for exam, event, or absence</li><li>Period: subject, teacher, room, time</li></ul><div class="e2e">Teacher on period = teacher on screen</div></div>
+              <div class="tile"><h3><span class="dot"></span>Homework</h3><p>Assign to class, section, or group; students submit from their side.</p><div class="e2e">Publish → submit → teacher tracks completion</div></div>
+              <div class="tile"><h3><span class="dot"></span>Exams</h3><ul><li>Terms, date sheet, marks, results</li><li>Clear view of how a student is doing</li></ul><div class="e2e">Schedule → marks → progress card PDF</div></div>
+              <div class="tile"><h3><span class="dot"></span>Promotions</h3><p>Move students to the next class at year end — with undo if a mistake is caught.</p><div class="e2e">Preview → fee check → promote or roll back</div></div>
             </div>
           </div>
-          <footer class="slide-footer">
-            <img class="footer-logo" src="assets/logo.jpg" alt="" />
-            <span class="footer-text">BigBridz | School Management System | Explained Demo</span>
-            <span class="page-num">5 / 18</span>
-          </footer>
+          <footer class="slide-foot"><img src="assets/logo.jpg" alt="" /><span>BigBridz School</span><span class="num">5 / 12</span></footer>
         </article>
 
-        <!-- Slide 6 -->
-        <article class="slide" data-slide="6">
-          <header class="slide-header with-logo">
-            <img class="logo" src="assets/logo.jpg" alt="BigBridz" />
-            <div>
-              <h2>Student journey explained</h2>
-              <p class="subtitle">From admission to promotion — one continuous flow</p>
-            </div>
+        <!-- 6 Daily life -->
+        <article class="slide">
+          <header class="slide-head">
+            <p class="eyebrow">Module · Operations</p>
+            <h2>Daily school life on campus</h2>
+            <p class="sub">What happens every day — attendance to bus.</p>
           </header>
           <div class="slide-body">
-            <div class="grasp-point"><strong>Key grasp</strong> The same student ID travels from admission to alumni-ready records — no duplicate spreadsheets per year.</div>
-            <div class="e2e-flow">
-              <div class="e2e-row"><span>Admit</span><span>Capture application → enroll profile → link parent contacts for SMS/WhatsApp.</span></div>
-              <div class="e2e-row"><span>Place</span><span>Assign grade, section, groups → issue ID card → attach fee structure &amp; transport route.</span></div>
-              <div class="e2e-row"><span>Engage</span><span>Timetable drives teaching; attendance (with notify), homework, leaves, events logged daily.</span></div>
-              <div class="e2e-row"><span>Assess</span><span>Exam term → schedule → marks entry → analytics → progress-card PDF to parents.</span></div>
-              <div class="e2e-row"><span>Promote</span><span>Preview next grade/section → settle/preview fees → apply promotion or revert with audit.</span></div>
+            <div class="grid-3">
+              <div class="tile"><h3><span class="dot"></span>Attendance</h3><p>Mark a class quickly; absent list; parent message; reports for students and teachers.</p><div class="e2e">Mark → notify parent → reports &amp; leave link</div></div>
+              <div class="tile"><h3><span class="dot"></span>Leave</h3><p>Students and teachers apply; approver accepts or declines; history on profile.</p></div>
+              <div class="tile"><h3><span class="dot"></span>Holidays &amp; events</h3><p>Campus calendar — closures and programs in one list; alerts to families.</p></div>
+              <div class="tile"><h3><span class="dot"></span>Fees</h3><p>Fee heads, class-wise plan, dues, collection, receipt, overdue view.</p><div class="e2e">Plan → due → collect → PDF statement</div></div>
+              <div class="tile"><h3><span class="dot"></span>Accounts &amp; bills</h3><p>School income and expenses with approval; raise bill, send, record payment.</p></div>
+              <div class="tile"><h3><span class="dot"></span>Library</h3><p>Books in, books out, who has what — fines and reminders.</p></div>
+              <div class="tile" style="grid-column:1/-1"><h3><span class="dot"></span>Transport</h3><p>Buses, routes, student–route assignment, <strong>live boarding</strong> for today’s trip; driver portal.</p><div class="e2e">Route → assign student → board → optional transport fee</div></div>
             </div>
           </div>
-          <footer class="slide-footer">
-            <img class="footer-logo" src="assets/logo.jpg" alt="" />
-            <span class="footer-text">BigBridz | School Management System | Explained Demo</span>
-            <span class="page-num">6 / 18</span>
-          </footer>
+          <footer class="slide-foot"><img src="assets/logo.jpg" alt="" /><span>BigBridz School</span><span class="num">6 / 12</span></footer>
         </article>
 
-        <!-- Slide 7 -->
-        <article class="slide" data-slide="7">
-          <header class="slide-header with-logo">
-            <img class="logo" src="assets/logo.jpg" alt="BigBridz" />
-            <div>
-              <h2>Homework / Assignments explained</h2>
-              <p class="subtitle">How teachers assign work and track completion</p>
-            </div>
+        <!-- 7 Messages -->
+        <article class="slide">
+          <header class="slide-head">
+            <p class="eyebrow">Module · Control</p>
+            <h2>Messages, data &amp; campus control</h2>
+            <p class="sub">Reach families — and govern how data moves between campuses.</p>
           </header>
           <div class="slide-body">
-            <div class="grasp-point"><strong>Key grasp</strong> One assignment record handles targeting, student submission, teacher review, and reporting — no separate WhatsApp thread for homework.</div>
-            <div class="e2e-flow">
-              <div class="e2e-row"><span>Create</span><span>Teacher adds title, subject, instructions, due date, attachments if any.</span></div>
-              <div class="e2e-row"><span>Target</span><span>Pick class, section, or student group; system previews exact student list before send.</span></div>
-              <div class="e2e-row"><span>Publish</span><span>Students/parents see assignment in portal; optional in-app or SMS reminder.</span></div>
-              <div class="e2e-row"><span>Submit</span><span>Student uploads work; timestamp stored against the same assignment ID.</span></div>
-              <div class="e2e-row"><span>Review</span><span>Teacher marks submitted/late/missing; class completion visible in one grid.</span></div>
+            <div class="grid-2">
+              <div class="tile"><h3><span class="dot"></span>Notices &amp; circulars</h3><p>Announcements to staff and parents; important circulars can ask for read confirmation.</p><div class="e2e">Publish → audience → track read</div></div>
+              <div class="tile"><h3><span class="dot"></span>SMS &amp; WhatsApp</h3><p>Templates, <strong>preview before send</strong>, history of what went out — with the child’s name filled in.</p></div>
+              <div class="tile"><h3><span class="dot"></span>Bring in old data</h3><p>Upload spreadsheet → validate rows → fix errors → save; rollback with approval if needed.</p><div class="e2e">Check before save — not blind import</div></div>
+              <div class="tile"><h3><span class="dot"></span>Campus transfer</h3><p>Move a student from one branch to another: request → approve / reject → complete.</p></div>
+              <div class="tile"><h3><span class="dot"></span>Activity history</h3><p>Important changes logged — principal sees who did what on sensitive actions.</p></div>
+              <div class="tile"><h3><span class="dot"></span>Settings</h3><p>People, roles, permissions per role, academic year — per campus or group policy.</p></div>
             </div>
-            <h4 class="section-label">Features included</h4>
-            <ul class="compact" style="font-size:0.85rem;padding-left:1.1rem">
-              <li>Class / section / group targeting (reuses group module)</li>
-              <li>Per-student submission status &amp; due-date enforcement</li>
-              <li>Tied to subject &amp; timetable context</li>
+          </div>
+          <footer class="slide-foot"><img src="assets/logo.jpg" alt="" /><span>BigBridz School</span><span class="num">7 / 12</span></footer>
+        </article>
+
+        <!-- 8 Mobile -->
+        <article class="slide">
+          <header class="slide-head">
+            <p class="eyebrow">Mobile</p>
+            <h2>Built for people away from the desk</h2>
+            <p class="sub">Same permissions as the office — nothing extra open on the phone.</p>
+          </header>
+          <div class="slide-body">
+            <div class="insight"><strong>One rule</strong> If it is not their job on the computer, it is not on their phone either.</div>
+            <ul class="check-list">
+              <li><strong>Teacher:</strong> today’s classes, mark attendance in the room, weekly/daily timetable including one-day changes, homework and exam work between periods, leave on the go.</li>
+              <li><strong>Parent:</strong> my child’s timetable, results, fee status, notices, bus — not other students.</li>
+              <li><strong>Student:</strong> my timetable, homework, results — my view only.</li>
+              <li><strong>Driver:</strong> route, boarding, trip progress — not fees or marks.</li>
+              <li><strong>Principal / owner:</strong> campus snapshot and approvals where their role allows.</li>
             </ul>
           </div>
-          <footer class="slide-footer">
-            <img class="footer-logo" src="assets/logo.jpg" alt="" />
-            <span class="footer-text">BigBridz | School Management System | Explained Demo</span>
-            <span class="page-num">7 / 18</span>
-          </footer>
+          <footer class="slide-foot"><img src="assets/logo.jpg" alt="" /><span>BigBridz School</span><span class="num">8 / 12</span></footer>
         </article>
 
-        <!-- Slide 8 -->
-        <article class="slide" data-slide="8">
-          <header class="slide-header with-logo">
-            <img class="logo" src="assets/logo.jpg" alt="BigBridz" />
-            <div>
-              <h2>Student Groups explained</h2>
-              <p class="subtitle">Why groups matter beyond class and section</p>
-            </div>
+        <!-- 9 Advanced -->
+        <article class="slide">
+          <header class="slide-head">
+            <p class="eyebrow">Differentiators</p>
+            <h2>What serious multi-campus schools notice</h2>
+            <p class="sub">Features that matter when you grow beyond a single building.</p>
           </header>
           <div class="slide-body">
-            <div class="grasp-point"><strong>Key grasp</strong> Groups are cross-module audience lists — create once, use for homework, fees reminders, SMS, WhatsApp, and events.</div>
-            <div class="e2e-flow">
-              <div class="e2e-row"><span>Define</span><span>Name group (e.g. Science Club, Bus Route A cluster, Grade 8 remedial).</span></div>
-              <div class="e2e-row"><span>Members</span><span>Add/remove students; membership screen shows who is in/out.</span></div>
-              <div class="e2e-row"><span>Use</span><span>Select group when publishing homework, campaigns, or calendar alerts.</span></div>
-              <div class="e2e-row"><span>Result</span><span>Only those parents/students receive message; audit shows who was targeted.</span></div>
-            </div>
-            <div class="compare">
-              <div class="compare-col"><h3 style="color: var(--blue)">Linked features</h3>
-                <ul><li>Homework / assignments targeting</li><li>Bulk SMS &amp; WhatsApp recipient preview</li><li>Event &amp; holiday alert audiences</li><li>Fee campaign segments (optional)</li></ul>
-              </div>
-              <div class="compare-col"><h3 style="color: var(--orange)">Outcomes</h3>
-                <ul><li>No manual student pick every time</li><li>Fewer wrong-parent messages</li><li>Clear list for coaches &amp; coordinators</li><li>Works across branches when permitted</li></ul>
-              </div>
-            </div>
-          </div>
-          <footer class="slide-footer">
-            <img class="footer-logo" src="assets/logo.jpg" alt="" />
-            <span class="footer-text">BigBridz | School Management System | Explained Demo</span>
-            <span class="page-num">8 / 18</span>
-          </footer>
-        </article>
-
-        <!-- Slide 9 -->
-        <article class="slide" data-slide="9">
-          <header class="slide-header with-logo">
-            <img class="logo" src="assets/logo.jpg" alt="BigBridz" />
-            <div>
-              <h2>Attendance &amp; Timetable explained</h2>
-              <p class="subtitle">Daily school rhythm</p>
-            </div>
-          </header>
-          <div class="slide-body">
-            <div class="grasp-point"><strong>Key grasp</strong> Timetable defines <em>what should happen</em>; attendance records <em>what did happen</em>; absentee notify closes the loop with parents automatically.</div>
-            <div class="grid grid-2">
-              <div class="card">
-                <div class="card-head blue">Attendance (E2E)</div>
-                <div class="card-body">
-                  <div class="e2e-flow" style="margin:0">
-                    <div class="e2e-row"><span>Open</span><span>Teacher picks class/date (or admin bulk).</span></div>
-                    <div class="e2e-row"><span>Mark</span><span>Present/absent per student; teacher attendance optional.</span></div>
-                    <div class="e2e-row"><span>Alert</span><span>Absent → parent SMS/WhatsApp/in-app (configurable).</span></div>
-                    <div class="e2e-row"><span>Report</span><span>Dashboard trends; ties to leaves &amp; exam eligibility.</span></div>
-                  </div>
-                </div>
-              </div>
-              <div class="card">
-                <div class="card-head orange">Timetable (E2E)</div>
-                <div class="card-body">
-                  <div class="e2e-flow" style="margin:0">
-                    <div class="e2e-row"><span>Build</span><span>Periods, subjects, rooms per class/section.</span></div>
-                    <div class="e2e-row"><span>Publish</span><span>Teachers see daily/weekly view; students/parents see schedule.</span></div>
-                    <div class="e2e-row"><span>Use</span><span>Homework &amp; exam planning reference same slots.</span></div>
-                    <div class="e2e-row"><span>Change</span><span>Edit once → whole branch sees update.</span></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <footer class="slide-footer">
-            <img class="footer-logo" src="assets/logo.jpg" alt="" />
-            <span class="footer-text">BigBridz | School Management System | Explained Demo</span>
-            <span class="page-num">9 / 18</span>
-          </footer>
-        </article>
-
-        <!-- Slide 10 -->
-        <article class="slide" data-slide="10">
-          <header class="slide-header with-logo">
-            <img class="logo" src="assets/logo.jpg" alt="BigBridz" />
-            <div>
-              <h2>Holidays, Events &amp; Leaves explained</h2>
-              <p class="subtitle">How calendar alerts keep the school aligned</p>
-            </div>
-          </header>
-          <div class="slide-body">
-            <div class="grasp-point"><strong>Key grasp</strong> Calendar items are not static dates — each can trigger audience-based alerts so parents know before the day arrives.</div>
-            <div class="grid grid-3">
-              <div class="card"><div class="card-head navy">Holidays</div><div class="card-body"><strong>E2E:</strong> Add to branch calendar → publish → SMS/WhatsApp/in-app to parents.<ul class="compact"><li>Advance alerts before closure</li><li>Visible in parent timeline</li></ul></div></div>
-              <div class="card"><div class="card-head blue">Events</div><div class="card-body"><strong>E2E:</strong> Create event → target grades/groups → staff &amp; parent awareness.<ul class="compact"><li>Sports day, exams, PTM scheduling</li><li>Linked to notification center</li></ul></div></div>
-              <div class="card"><div class="card-head orange">Leaves</div><div class="card-body"><strong>E2E:</strong> Request → approver action → attendance reflects approved leave.<ul class="compact"><li>Student &amp; teacher leave types</li><li>History on profile for audits</li></ul></div></div>
-            </div>
-          </div>
-          <footer class="slide-footer">
-            <img class="footer-logo" src="assets/logo.jpg" alt="" />
-            <span class="footer-text">BigBridz | School Management System | Explained Demo</span>
-            <span class="page-num">10 / 18</span>
-          </footer>
-        </article>
-
-        <!-- Slide 11 -->
-        <article class="slide" data-slide="11">
-          <header class="slide-header with-logo">
-            <img class="logo" src="assets/logo.jpg" alt="BigBridz" />
-            <div>
-              <h2>Communications explained</h2>
-              <p class="subtitle">In-app notifications + SMS + WhatsApp in one hub</p>
-            </div>
-          </header>
-          <div class="slide-body">
-            <div class="grasp-point"><strong>Key grasp</strong> Compose once → preview recipients → send on the right channel → read delivery logs. Same pattern for SMS, WhatsApp, and in-app.</div>
-            <div class="e2e-flow">
-              <div class="e2e-row"><span>Compose</span><span>Write message; pick roles, classes, groups, or custom list.</span></div>
-              <div class="e2e-row"><span>Preview</span><span>See exact parents/students; #tags# fill name, fee, class, etc.</span></div>
-              <div class="e2e-row"><span>Send</span><span>Route to notification center, SMS gateway, or Twilio WhatsApp queue.</span></div>
-              <div class="e2e-row"><span>Track</span><span>Logs, resend failed, webhook status for WhatsApp.</span></div>
-            </div>
-            <div class="grid grid-2">
-              <div class="card"><div class="card-head blue">In-app</div><div class="card-body">Staff inbox; compose to roles/users; campaigns for recurring fee/exam nudges.</div></div>
-              <div class="card"><div class="card-head orange">SMS &amp; WhatsApp</div><div class="card-body">Branch templates, bulk send, personalized tokens, full audit trail.</div></div>
-            </div>
-          </div>
-          <footer class="slide-footer">
-            <img class="footer-logo" src="assets/logo.jpg" alt="" />
-            <span class="footer-text">BigBridz | School Management System | Explained Demo</span>
-            <span class="page-num">11 / 18</span>
-          </footer>
-        </article>
-
-        <!-- Slide 12 -->
-        <article class="slide" data-slide="12">
-          <header class="slide-header with-logo">
-            <img class="logo" src="assets/logo.jpg" alt="BigBridz" />
-            <div>
-              <h2>Fees &amp; Finance explained</h2>
-              <p class="subtitle">How money moves from setup to collection</p>
-            </div>
-          </header>
-          <div class="slide-body">
-            <div class="grasp-point"><strong>Key grasp</strong> Every rupee links to the student profile — dues, payments, waivers, and PDF statements stay in one financial thread per child.</div>
-            <div class="e2e-flow">
-              <div class="e2e-row"><span>Define</span><span>Fee types: tuition, transport, library, exam, etc.</span></div>
-              <div class="e2e-row"><span>Structure</span><span>Amounts by grade, year, branch; optional transport link.</span></div>
-              <div class="e2e-row"><span>Due</span><span>Auto/outstanding dues per student; waive or adjust with permission.</span></div>
-              <div class="e2e-row"><span>Collect</span><span>Cash/online entry → receipt/invoice → accounts updated.</span></div>
-              <div class="e2e-row"><span>Share</span><span>Fee statement PDF for parents; admin collection reports.</span></div>
-              <div class="e2e-row"><span>Promote</span><span>Promotion can include fee settlement preview before year rollover.</span></div>
-            </div>
-          </div>
-          <footer class="slide-footer">
-            <img class="footer-logo" src="assets/logo.jpg" alt="" />
-            <span class="footer-text">BigBridz | School Management System | Explained Demo</span>
-            <span class="page-num">12 / 18</span>
-          </footer>
-        </article>
-
-        <!-- Slide 13 -->
-        <article class="slide" data-slide="13">
-          <header class="slide-header with-logo">
-            <img class="logo" src="assets/logo.jpg" alt="BigBridz" />
-            <div>
-              <h2>Exams &amp; Progress Cards explained</h2>
-              <p class="subtitle">Assessment flow from planning to report card</p>
-            </div>
-          </header>
-          <div class="slide-body">
-            <div class="grasp-point"><strong>Key grasp</strong> Exam data flows from planning → marks entry → analytics → parent-ready progress-card PDF — no separate report card spreadsheet.</div>
-            <div class="e2e-flow">
-              <div class="e2e-row"><span>Plan</span><span>Exam terms (Midterm, Final) for academic year.</span></div>
-              <div class="e2e-row"><span>Schedule</span><span>Subject-wise dates per class/section; visible to teachers.</span></div>
-              <div class="e2e-row"><span>Marks</span><span>Teacher enters per student/subject; validation by role.</span></div>
-              <div class="e2e-row"><span>Analyze</span><span>Class results &amp; statistics for academic review.</span></div>
-              <div class="e2e-row"><span>Deliver</span><span>Progress-card PDF download/share to parents.</span></div>
-            </div>
-            <h4 class="section-label">Features included</h4>
-            <ul class="compact" style="font-size:0.85rem;padding-left:1.1rem">
-              <li>Terms, schedules, marks, progress cards in one module chain</li>
-              <li>Uses same student, subject &amp; grade structure as timetable</li>
+            <ul class="check-list">
+              <li><strong>Many campuses</strong> under one school group — owner oversight without mixing campus data.</li>
+              <li><strong>Academic years</strong> kept separate — this year’s records do not mix with last year’s.</li>
+              <li><strong>Weekly timetable + single-day special</strong> — exams, events, or substitute teacher on one date.</li>
+              <li>Teacher chosen on a period is the teacher shown everywhere that period is referenced.</li>
+              <li>Fee dues, receipts, and bills stay on the <strong>same student</strong> across modules.</li>
+              <li>Messages use real names — preview the recipient list before send.</li>
+              <li>Imports validated before commit; controlled rollback when something went wrong.</li>
+              <li>Parents see only their child; students see only themselves.</li>
             </ul>
           </div>
-          <footer class="slide-footer">
-            <img class="footer-logo" src="assets/logo.jpg" alt="" />
-            <span class="footer-text">BigBridz | School Management System | Explained Demo</span>
-            <span class="page-num">13 / 18</span>
-          </footer>
+          <footer class="slide-foot"><img src="assets/logo.jpg" alt="" /><span>BigBridz School</span><span class="num">9 / 12</span></footer>
         </article>
 
-        <!-- Slide 14 -->
-        <article class="slide" data-slide="14">
-          <header class="slide-header with-logo">
-            <img class="logo" src="assets/logo.jpg" alt="BigBridz" />
-            <div>
-              <h2>Transport, Library &amp; ID Cards explained</h2>
-              <p class="subtitle">Campus operations that support every school day</p>
-            </div>
+        <!-- 10 Security -->
+        <article class="slide">
+          <header class="slide-head">
+            <p class="eyebrow">Trust</p>
+            <h2>Security in plain words</h2>
+            <p class="sub">What families and boards ask — answered in behaviour, not slogans.</p>
           </header>
           <div class="slide-body">
-            <div class="grasp-point"><strong>Key grasp</strong> Campus ops modules share the student profile: route assignment, book issues, and ID scans all resolve to the same child record.</div>
-            <div class="bullet-cols three">
-              <div>
-                <h4>Transport E2E</h4>
-                <dl class="module-features">
-                  <dt>Setup</dt><dd>Routes, stops, vehicles, drivers, student-route assignment.</dd>
-                  <dt>Daily</dt><dd>Live boarding/trips; driver portal; vehicle tracking.</dd>
-                  <dt>Finance</dt><dd>Transport fee type linked to assigned route.</dd>
-                </dl>
-              </div>
-              <div>
-                <h4>Library E2E</h4>
-                <dl class="module-features">
-                  <dt>Catalog</dt><dd>Books, copies, shelves, procurement.</dd>
-                  <dt>Circulate</dt><dd>Issue, return, renew, reservations.</dd>
-                  <dt>Control</dt><dd>Fines, stock audit, overdue SMS/reminders.</dd>
-                </dl>
-              </div>
-              <div>
-                <h4>ID Card E2E</h4>
-                <dl class="module-features">
-                  <dt>Issue</dt><dd>Generate card from student profile; print PDF.</dd>
-                  <dt>Verify</dt><dd>Desk scan; active/lost status.</dd>
-                  <dt>Access</dt><dd>Student/parent view own card in portal.</dd>
-                </dl>
-              </div>
+            <div class="score-grid">
+              <div class="score-card"><span class="score-badge high">Strong</span><h4>Right person, right screen</h4><p>Teacher cannot open accounts. Parent cannot open another child’s file. If it is not their duty, it is hidden — and blocked on the server too.</p></div>
+              <div class="score-card"><span class="score-badge high">Strong</span><h4>Sign-in stays separate</h4><p>Each person signs in as themselves. Owner session and campus office session are not confused; sign-out is clear.</p></div>
+              <div class="score-card"><span class="score-badge">Strong</span><h4>Records stay private</h4><p>No browsing the school by guessing IDs. You only open records your role and campus allow.</p></div>
+              <div class="score-card"><span class="score-badge high">Strong</span><h4>Money &amp; marks need duty</h4><p>Collect fee, approve expense, edit marks, delete record — separate permissions. Viewing a list ≠ changing it.</p></div>
+              <div class="score-card" style="grid-column:1/-1"><span class="score-badge">Strong</span><h4>Remember important actions</h4><p>Sensitive changes logged; failed sign-in slowed down; clear “not allowed” messages instead of confusing errors.</p></div>
             </div>
+            <p class="callout">If it is not your job, you cannot see it and you cannot change it.</p>
           </div>
-          <footer class="slide-footer">
-            <img class="footer-logo" src="assets/logo.jpg" alt="" />
-            <span class="footer-text">BigBridz | School Management System | Explained Demo</span>
-            <span class="page-num">14 / 18</span>
-          </footer>
+          <footer class="slide-foot"><img src="assets/logo.jpg" alt="" /><span>BigBridz School</span><span class="num">10 / 12</span></footer>
         </article>
 
-        <!-- Slide 15 -->
-        <article class="slide" data-slide="15">
-          <header class="slide-header with-logo">
-            <img class="logo" src="assets/logo.jpg" alt="BigBridz" />
-            <div>
-              <h2>Security &amp; roles explained</h2>
-              <p class="subtitle">Who can do what — and how the system enforces it</p>
-            </div>
+        <!-- 11 Why -->
+        <article class="slide">
+          <header class="slide-head">
+            <p class="eyebrow">Summary</p>
+            <h2>Why a school group chooses BigBridz</h2>
+            <p class="sub">One story from admission to the school bus — every campus.</p>
           </header>
           <div class="slide-body">
-            <div class="grasp-point"><strong>Key grasp</strong> Security is end-to-end: UI hides buttons you cannot use, API blocks unauthorized calls, and audit shows who did what.</div>
-            <div class="e2e-flow">
-              <div class="e2e-row"><span>Login</span><span>JWT/token; role loads allowed modules only (Angular guards).</span></div>
-              <div class="e2e-row"><span>Action</span><span>Permission keys e.g. fees.collect, assignments.create checked in UI + Laravel.</span></div>
-              <div class="e2e-row"><span>Scope</span><span>Branch boundary — users cannot cross campus data.</span></div>
-              <div class="e2e-row"><span>Audit</span><span>Log critical changes; soft-delete &amp; restore records.</span></div>
-            </div>
-            <p class="lead" style="margin-top:0.5rem;font-size:0.88rem">Roles: SuperAdmin, BranchAdmin, Teacher, Staff — each maps to a least-privilege module set.</p>
+            <ul class="check-list">
+              <li>Admission through transport in <strong>one system</strong> — not parallel Excel and chat groups.</li>
+              <li><strong>Office on computer;</strong> teacher, parent, student, driver on phone.</li>
+              <li>Ready for <strong>more than one campus</strong> with branch transfer and group oversight.</li>
+              <li>Fees and messages sit on the <strong>same student</strong> — office stops copying names between tools.</li>
+              <li>Privacy and permissions are <strong>daily use</strong>, built into every screen.</li>
+              <li>End-to-end on each campus: people → academics → daily ops → messages → audit.</li>
+            </ul>
           </div>
-          <footer class="slide-footer">
-            <img class="footer-logo" src="assets/logo.jpg" alt="" />
-            <span class="footer-text">BigBridz | School Management System | Explained Demo</span>
-            <span class="page-num">15 / 18</span>
-          </footer>
+          <footer class="slide-foot"><img src="assets/logo.jpg" alt="" /><span>BigBridz School</span><span class="num">11 / 12</span></footer>
         </article>
 
-        <!-- Slide 16 -->
-        <article class="slide" data-slide="16">
-          <header class="slide-header with-logo">
-            <img class="logo" src="assets/logo.jpg" alt="BigBridz" />
-            <div>
-              <h2>Complete verified capability list</h2>
-              <p class="subtitle">Everything included in the end-to-end demo</p>
-            </div>
-          </header>
+        <!-- 12 Close -->
+        <article class="slide close-slide">
           <div class="slide-body">
-            <div class="grasp-point"><strong>Key grasp</strong> Verified demo scope — every item below is a live module chain, not a slide bullet only.</div>
-            <div class="bullet-cols three">
-              <div>
-                <h4>Academic Core (E2E)</h4>
-                <ul>
-                  <li><strong>Admit → profile</strong> → groups → ID</li>
-                  <li><strong>Timetable</strong> → attendance → absentee notify</li>
-                  <li><strong>Homework</strong> → submit → teacher review</li>
-                  <li><strong>Exams</strong> → marks → progress-card PDF</li>
-                  <li><strong>Promote</strong> with fee preview &amp; rollback</li>
-                </ul>
-              </div>
-              <div>
-                <h4>Finance &amp; Ops (E2E)</h4>
-                <ul>
-                  <li><strong>Fees:</strong> type → due → collect → PDF</li>
-                  <li><strong>Transport:</strong> route → boarding → track</li>
-                  <li><strong>Library:</strong> catalog → issue → fine</li>
-                  <li><strong>ID:</strong> issue → scan → print</li>
-                  <li><strong>Branch transfer</strong> with audit</li>
-                </ul>
-              </div>
-              <div>
-                <h4>Comms &amp; Control (E2E)</h4>
-                <ul>
-                  <li><strong>Calendar:</strong> holiday/event/leave → alert</li>
-                  <li><strong>Notify</strong> + campaigns + SMS + WhatsApp logs</li>
-                  <li><strong>Dashboard</strong> + global search + import/export</li>
-                  <li><strong>Roles/permissions</strong> on UI + API + audit</li>
-                </ul>
-              </div>
-            </div>
+            <img class="hero-logo" src="assets/logo.jpg" alt="BigBridz" width="160" height="64" />
+            <h2>BigBridz School</h2>
+            <p>One place for the whole school day — every campus you run.</p>
+            <p>From the first admission form to the last bus. From the owner to the class teacher.</p>
+            <p>Each person sees only what they should.</p>
+            <p class="quote-line" style="margin-top:1.25rem">The school runs in the open. Family information does not.</p>
+            <p style="margin-top:1rem;font-size:0.9rem;opacity:0.85">BigBridz Pvt Ltd · Let’s walk through your campuses live.</p>
           </div>
-          <footer class="slide-footer">
-            <img class="footer-logo" src="assets/logo.jpg" alt="" />
-            <span class="footer-text">BigBridz | School Management System | Explained Demo</span>
-            <span class="page-num">16 / 18</span>
-          </footer>
-        </article>
-
-        <!-- Slide 17 -->
-        <article class="slide" data-slide="17">
-          <header class="slide-header with-logo">
-            <img class="logo" src="assets/logo.jpg" alt="BigBridz" />
-            <div>
-              <h2>How to present the live demo</h2>
-              <p class="subtitle">Speak these points while clicking through the app</p>
-            </div>
-          </header>
-          <div class="slide-body">
-            <p class="grasp-point" style="margin-bottom:0.75rem"><strong>Tip</strong> For each step, say: who starts → what they click → what parent/admin sees → what is logged.</p>
-            <ol class="demo-list">
-              <li><span class="n">1</span><span><strong>Login &amp; Dashboard</strong> — Role-only menus; branch KPIs (attendance, fees, alerts).</span></li>
-              <li><span class="n">2</span><span><strong>Student E2E</strong> — One profile: admission data, fees, transport, library, ID tab.</span></li>
-              <li><span class="n">3</span><span><strong>Group</strong> — Show group members → reuse in homework/SMS audience.</span></li>
-              <li><span class="n">4</span><span><strong>Attendance</strong> — Mark absent → show parent SMS/WhatsApp/in-app path.</span></li>
-              <li><span class="n">5</span><span><strong>Homework</strong> — Create → preview students → publish → submission status.</span></li>
-              <li><span class="n">6</span><span><strong>Holiday</strong> — Calendar entry → publish → preview parent message.</span></li>
-              <li><span class="n">7</span><span><strong>Fees</strong> — Due → collect → receipt + fee statement PDF.</span></li>
-              <li><span class="n">8</span><span><strong>Exams</strong> — Marks entry → progress-card PDF download.</span></li>
-              <li><span class="n">9</span><span><strong>Ops</strong> — One transport boarding, one library issue, one ID verify.</span></li>
-              <li><span class="n">10</span><span><strong>Comms + audit</strong> — SMS/WhatsApp preview; show permission denied + log entry.</span></li>
-            </ol>
-          </div>
-          <footer class="slide-footer">
-            <img class="footer-logo" src="assets/logo.jpg" alt="" />
-            <span class="footer-text">BigBridz | School Management System | Explained Demo</span>
-            <span class="page-num">17 / 18</span>
-          </footer>
-        </article>
-
-        <!-- Slide 18 -->
-        <article class="slide" data-slide="18">
-          <div class="slide-body thank-you">
-            <img class="hero-logo" src="assets/logo.jpg" alt="BigBridz" width="180" height="72" />
-            <h2>Thank You</h2>
-            <p>Questions?</p>
-            <p>Let’s walk through the live system.</p>
-            <p style="margin-top: 1rem"><strong>BigBridz Pvt Ltd</strong></p>
-            <p>School Management System — Explained Demo</p>
-          </div>
-          <footer class="slide-footer">
-            <img class="footer-logo" src="assets/logo.jpg" alt="" />
-            <span class="footer-text">BigBridz | School Management System | Explained Demo</span>
-            <span class="page-num">18 / 18</span>
-          </footer>
+          <footer class="slide-foot"><img src="assets/logo.jpg" alt="" /><span>BigBridz School</span><span class="num">12 / 12</span></footer>
         </article>
       </div>
     </main>
 
-    <nav class="deck-nav" aria-label="Slide pagination">
-      <div class="deck-dots" id="deckDots"></div>
-    </nav>
-
-    <nav class="mobile-bar" aria-label="Mobile navigation">
+    <nav class="deck-nav" aria-label="Pagination"><div class="deck-dots" id="deckDots"></div></nav>
+    <nav class="mobile-bar" aria-label="Mobile nav">
       <button type="button" id="mPrevBtn" aria-label="Previous">←</button>
       <button type="button" id="mMenuBtn" aria-label="Slides">Slides</button>
-      <span id="mCounter">1 / 18</span>
+      <span id="mCounter">1 / 12</span>
       <button type="button" id="mNextBtn" aria-label="Next">→</button>
     </nav>
   </div>
