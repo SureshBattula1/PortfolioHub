@@ -2,7 +2,7 @@ name: Deploy presentation site
 
 on:
   push:
-    branches: ["main", "cursor/responsive-bigbridz-presentation-e127"]
+    branches: ["main"]
   workflow_dispatch:
 
 permissions:
@@ -23,10 +23,19 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
+      - name: Prepare static site folder
+        run: |
+          mkdir -p _site
+          cp index.html styles.css app.js manifest.webmanifest .nojekyll _site/
+          cp -r assets _site/
+          cp BigBridz_School_Management_Demo_Responsive.pptx _site/
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
