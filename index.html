@@ -66,23 +66,54 @@
             </div>
           </header>
           <div class="slide-body">
-            <p class="lead card-highlight">BigBridz is a school ERP that connects academics, fees, transport, library, and parent communication in one place. Instead of using separate tools for attendance, homework, holidays, and fee collection, school staff work in a single system with clear roles.</p>
+            <div class="grasp-point">
+              <strong>Key grasp</strong>
+              One student profile powers every module — attendance, fees, exams, transport, library, and messages all read the same record, so data is entered once and reused everywhere.
+            </div>
             <div class="grid grid-4">
               <div class="card">
-                <div class="card-head blue">For School Admins</div>
-                <div class="card-body">Manage branches, users, fees, promotions, and reports from one dashboard.</div>
+                <div class="card-head blue">School Admins</div>
+                <div class="card-body">
+                  <strong>E2E:</strong> Setup branch → users &amp; roles → fee rules → promotions → dashboards &amp; exports.
+                  <ul class="compact">
+                    <li>Multi-branch control, imports, global search</li>
+                    <li>Approve promotions, branch transfers, waivers</li>
+                    <li>Audit who changed fees, marks, or profiles</li>
+                  </ul>
+                </div>
               </div>
               <div class="card">
-                <div class="card-head orange">For Teachers</div>
-                <div class="card-body">Mark attendance, assign homework, enter exam marks, and share class updates.</div>
+                <div class="card-head orange">Teachers</div>
+                <div class="card-body">
+                  <strong>E2E:</strong> Timetable → attendance → homework → marks → class communication.
+                  <ul class="compact">
+                    <li>Mark daily attendance; trigger absentee alerts</li>
+                    <li>Target assignments by class, section, or group</li>
+                    <li>Enter exam marks tied to progress-card PDF</li>
+                  </ul>
+                </div>
               </div>
               <div class="card">
-                <div class="card-head blue">For Operations</div>
-                <div class="card-body">Run transport, library, ID cards, holidays, events, and leave approvals.</div>
+                <div class="card-head blue">Operations</div>
+                <div class="card-body">
+                  <strong>E2E:</strong> Routes &amp; library catalog → daily transactions → fees/links → parent alerts.
+                  <ul class="compact">
+                    <li>Transport live boarding, driver portal, vehicle tracking</li>
+                    <li>Library issue/return, fines, overdue reminders</li>
+                    <li>ID card issue, verify desk scan, print PDF</li>
+                  </ul>
+                </div>
               </div>
               <div class="card">
-                <div class="card-head orange">For Parents/Students</div>
-                <div class="card-body">Receive SMS/WhatsApp alerts, fee statements, progress cards, and holiday notices.</div>
+                <div class="card-head orange">Parents / Students</div>
+                <div class="card-body">
+                  <strong>E2E:</strong> Alerts in app + SMS/WhatsApp → fee PDF → progress card → calendar.
+                  <ul class="compact">
+                    <li>Homework due dates and submission status</li>
+                    <li>Fee dues, receipts, and statement download</li>
+                    <li>Holidays, events, leave status on one timeline</li>
+                  </ul>
+                </div>
               </div>
             </div>
           </div>
@@ -145,12 +176,13 @@
             </div>
           </header>
           <div class="slide-body">
-            <p class="lead">Users open the Angular web app. The app calls the Laravel API with secure login tokens. Data is saved branch-wise, and messages go out through SMS/WhatsApp gateways.</p>
-            <div class="steps cols-4">
-              <div class="step"><span class="num">1</span><h4>Login</h4><p>Staff sign in. The system loads their role and allowed modules only.</p></div>
-              <div class="step"><span class="num">2</span><h4>Work in UI</h4><p>Angular screens for students, fees, homework, transport, etc.</p></div>
-              <div class="step"><span class="num">3</span><h4>API validates</h4><p>Laravel checks permissions, branch scope, and business rules.</p></div>
-              <div class="step"><span class="num">4</span><h4>Save &amp; notify</h4><p>Data is stored; alerts can go to notification center / SMS / WhatsApp.</p></div>
+            <div class="grasp-point"><strong>Key grasp</strong> Angular = what users see; Laravel = rules &amp; data; gateways = parent reach. Same request flows through all three on every feature.</div>
+            <div class="e2e-flow">
+              <div class="e2e-row"><span>Login</span><span>Token issued; role + permissions + branch list loaded to UI.</span></div>
+              <div class="e2e-row"><span>Action</span><span>Teacher/admin completes task (e.g. mark absent, collect fee).</span></div>
+              <div class="e2e-row"><span>API</span><span>Laravel validates permission, branch, business rules; writes DB.</span></div>
+              <div class="e2e-row"><span>Notify</span><span>Triggers in-app, SMS, or WhatsApp based on module rules.</span></div>
+              <div class="e2e-row"><span>Audit</span><span>Critical changes logged; dashboards &amp; PDFs read same data.</span></div>
             </div>
           </div>
           <footer class="slide-footer">
@@ -170,13 +202,14 @@
             </div>
           </header>
           <div class="slide-body">
+            <div class="grasp-point"><strong>Key grasp</strong> Six module families connect in order: setup structure → run the school day → collect money → inform parents → operate campus → govern with roles &amp; audit.</div>
             <div class="grid grid-3">
-              <div class="card"><div class="card-head navy">People &amp; Setup</div><div class="card-body">Branches, grades, sections, subjects, students, teachers, and groups form the school structure.</div></div>
-              <div class="card"><div class="card-head blue">Daily Academics</div><div class="card-body">Attendance, homework, timetable, exams, and promotions run the school day and year.</div></div>
-              <div class="card"><div class="card-head orange">Money &amp; Records</div><div class="card-body">Fee types, dues, collection, invoices, accounts, and PDF statements manage finance.</div></div>
-              <div class="card"><div class="card-head orange">Parent Reach</div><div class="card-body">Holidays, events, leaves, in-app alerts, SMS, and WhatsApp keep everyone informed.</div></div>
-              <div class="card"><div class="card-head blue">Campus Ops</div><div class="card-body">Transport, library, and ID cards support movement, books, and identity on campus.</div></div>
-              <div class="card"><div class="card-head navy">Control Center</div><div class="card-body">Dashboard, imports, global search, roles, permissions, and audit keep ops safe.</div></div>
+              <div class="card"><div class="card-head navy">People &amp; Setup</div><div class="card-body"><strong>E2E:</strong> Branch → grades/sections/subjects → admit student → assign teacher → optional groups.<ul class="compact"><li>Admissions &amp; full student profile</li><li>Teachers, departments, timetables inputs</li><li>Groups for homework, SMS, events</li></ul></div></div>
+              <div class="card"><div class="card-head blue">Daily Academics</div><div class="card-body"><strong>E2E:</strong> Timetable → attendance (+ notify) → homework → exams → promotion preview.<ul class="compact"><li>Absentee parent alerts</li><li>Assignments with class/section/group target</li><li>Marks → progress-card PDF</li></ul></div></div>
+              <div class="card"><div class="card-head orange">Money &amp; Records</div><div class="card-body"><strong>E2E:</strong> Fee types → structure by grade → dues per student → collect → invoice/PDF.<ul class="compact"><li>Waive/adjust dues; accounts ledger</li><li>Transport fee linkage</li><li>Branch transfer fee handling</li></ul></div></div>
+              <div class="card"><div class="card-head orange">Parent Reach</div><div class="card-body"><strong>E2E:</strong> Publish calendar item → preview audience → SMS/WhatsApp/in-app → delivery logs.<ul class="compact"><li>Holiday calendar + advance alerts</li><li>Events &amp; leave approvals</li><li>Campaigns for fees &amp; exams</li></ul></div></div>
+              <div class="card"><div class="card-head blue">Campus Ops</div><div class="card-body"><strong>E2E:</strong> Master data (route/book/ID) → daily transaction → fee or alert if needed.<ul class="compact"><li>Transport boarding &amp; tracking</li><li>Library fines &amp; stock audit</li><li>ID verify scan &amp; student view</li></ul></div></div>
+              <div class="card"><div class="card-head navy">Control Center</div><div class="card-body"><strong>E2E:</strong> Role login → permission check on every action → audit log → restore if mistake.<ul class="compact"><li>Dashboard KPIs per branch</li><li>Bulk import/export</li><li>Global search across modules</li></ul></div></div>
             </div>
           </div>
           <footer class="slide-footer">
@@ -196,13 +229,13 @@
             </div>
           </header>
           <div class="slide-body">
-            <p class="lead">Every student follows the same lifecycle. BigBridz keeps that journey connected so staff never re-enter the same data.</p>
-            <div class="pipeline">
-              <div class="flow-item"><strong>Admit</strong><span>Application is captured and converted into an enrolled student profile.</span></div>
-              <div class="flow-item"><strong>Place</strong><span>Student is assigned grade, section, optional groups, and an ID card.</span></div>
-              <div class="flow-item"><strong>Engage</strong><span>Daily attendance, homework, timetable, leaves, and events are tracked.</span></div>
-              <div class="flow-item"><strong>Assess</strong><span>Exam schedules, marks entry, and progress-card PDF are generated.</span></div>
-              <div class="flow-item"><strong>Promote</strong><span>Promotion is previewed, fees handled, then applied (or reverted if needed).</span></div>
+            <div class="grasp-point"><strong>Key grasp</strong> The same student ID travels from admission to alumni-ready records — no duplicate spreadsheets per year.</div>
+            <div class="e2e-flow">
+              <div class="e2e-row"><span>Admit</span><span>Capture application → enroll profile → link parent contacts for SMS/WhatsApp.</span></div>
+              <div class="e2e-row"><span>Place</span><span>Assign grade, section, groups → issue ID card → attach fee structure &amp; transport route.</span></div>
+              <div class="e2e-row"><span>Engage</span><span>Timetable drives teaching; attendance (with notify), homework, leaves, events logged daily.</span></div>
+              <div class="e2e-row"><span>Assess</span><span>Exam term → schedule → marks entry → analytics → progress-card PDF to parents.</span></div>
+              <div class="e2e-row"><span>Promote</span><span>Preview next grade/section → settle/preview fees → apply promotion or revert with audit.</span></div>
             </div>
           </div>
           <footer class="slide-footer">
@@ -222,14 +255,20 @@
             </div>
           </header>
           <div class="slide-body">
-            <p class="lead card-highlight">Homework is not just a note. Teachers create an assignment, choose who should receive it (class, section, or group), and students submit work back into the same record.</p>
-            <div class="steps cols-5">
-              <div class="step"><span class="num">1</span><h4>Create</h4><p>Teacher writes title, subject, due date, and instructions.</p></div>
-              <div class="step"><span class="num">2</span><h4>Target</h4><p>System previews eligible students by class / section / group.</p></div>
-              <div class="step"><span class="num">3</span><h4>Publish</h4><p>Assignment appears for the selected students.</p></div>
-              <div class="step"><span class="num">4</span><h4>Submit</h4><p>Students upload / record their submission.</p></div>
-              <div class="step"><span class="num">5</span><h4>Review</h4><p>Teacher opens the assignment view and tracks status.</p></div>
+            <div class="grasp-point"><strong>Key grasp</strong> One assignment record handles targeting, student submission, teacher review, and reporting — no separate WhatsApp thread for homework.</div>
+            <div class="e2e-flow">
+              <div class="e2e-row"><span>Create</span><span>Teacher adds title, subject, instructions, due date, attachments if any.</span></div>
+              <div class="e2e-row"><span>Target</span><span>Pick class, section, or student group; system previews exact student list before send.</span></div>
+              <div class="e2e-row"><span>Publish</span><span>Students/parents see assignment in portal; optional in-app or SMS reminder.</span></div>
+              <div class="e2e-row"><span>Submit</span><span>Student uploads work; timestamp stored against the same assignment ID.</span></div>
+              <div class="e2e-row"><span>Review</span><span>Teacher marks submitted/late/missing; class completion visible in one grid.</span></div>
             </div>
+            <h4 class="section-label">Features included</h4>
+            <ul class="compact" style="font-size:0.85rem;padding-left:1.1rem">
+              <li>Class / section / group targeting (reuses group module)</li>
+              <li>Per-student submission status &amp; due-date enforcement</li>
+              <li>Tied to subject &amp; timetable context</li>
+            </ul>
           </div>
           <footer class="slide-footer">
             <img class="footer-logo" src="assets/logo.jpg" alt="" />
@@ -248,23 +287,19 @@
             </div>
           </header>
           <div class="slide-body">
-            <p class="lead">Classes and sections organize academics. Groups organize people for special purposes — sports teams, bus clusters, remedial batches, or parent communication sets.</p>
+            <div class="grasp-point"><strong>Key grasp</strong> Groups are cross-module audience lists — create once, use for homework, fees reminders, SMS, WhatsApp, and events.</div>
+            <div class="e2e-flow">
+              <div class="e2e-row"><span>Define</span><span>Name group (e.g. Science Club, Bus Route A cluster, Grade 8 remedial).</span></div>
+              <div class="e2e-row"><span>Members</span><span>Add/remove students; membership screen shows who is in/out.</span></div>
+              <div class="e2e-row"><span>Use</span><span>Select group when publishing homework, campaigns, or calendar alerts.</span></div>
+              <div class="e2e-row"><span>Result</span><span>Only those parents/students receive message; audit shows who was targeted.</span></div>
+            </div>
             <div class="compare">
-              <div class="compare-col"><h3 style="color: var(--blue)">How groups work</h3>
-                <ul>
-                  <li>Create a named group (example: Grade 8 Science Club).</li>
-                  <li>Add or remove student members anytime.</li>
-                  <li>View membership clearly in one screen.</li>
-                  <li>Reuse the same group across modules.</li>
-                </ul>
+              <div class="compare-col"><h3 style="color: var(--blue)">Linked features</h3>
+                <ul><li>Homework / assignments targeting</li><li>Bulk SMS &amp; WhatsApp recipient preview</li><li>Event &amp; holiday alert audiences</li><li>Fee campaign segments (optional)</li></ul>
               </div>
-              <div class="compare-col"><h3 style="color: var(--orange)">Why groups help</h3>
-                <ul>
-                  <li>Send homework only to that group.</li>
-                  <li>Target SMS / WhatsApp to group parents.</li>
-                  <li>Use groups for event or holiday alerts.</li>
-                  <li>Avoid re-selecting students every time.</li>
-                </ul>
+              <div class="compare-col"><h3 style="color: var(--orange)">Outcomes</h3>
+                <ul><li>No manual student pick every time</li><li>Fewer wrong-parent messages</li><li>Clear list for coaches &amp; coordinators</li><li>Works across branches when permitted</li></ul>
               </div>
             </div>
           </div>
@@ -285,14 +320,29 @@
             </div>
           </header>
           <div class="slide-body">
+            <div class="grasp-point"><strong>Key grasp</strong> Timetable defines <em>what should happen</em>; attendance records <em>what did happen</em>; absentee notify closes the loop with parents automatically.</div>
             <div class="grid grid-2">
               <div class="card">
-                <div class="card-head blue">Attendance</div>
-                <div class="card-body">Teachers or admins mark student and teacher attendance by date/class. Dashboard shows present / absent trends quickly. System can notify parents when a student is absent. This reduces manual calling and keeps records consistent for reports.</div>
+                <div class="card-head blue">Attendance (E2E)</div>
+                <div class="card-body">
+                  <div class="e2e-flow" style="margin:0">
+                    <div class="e2e-row"><span>Open</span><span>Teacher picks class/date (or admin bulk).</span></div>
+                    <div class="e2e-row"><span>Mark</span><span>Present/absent per student; teacher attendance optional.</span></div>
+                    <div class="e2e-row"><span>Alert</span><span>Absent → parent SMS/WhatsApp/in-app (configurable).</span></div>
+                    <div class="e2e-row"><span>Report</span><span>Dashboard trends; ties to leaves &amp; exam eligibility.</span></div>
+                  </div>
+                </div>
               </div>
               <div class="card">
-                <div class="card-head orange">Timetable</div>
-                <div class="card-body">Schools define periods and subject slots for each class/section. Teachers see what to teach and when. Timetable supports planning of homework and exams. Changes are edited once and reflected for the whole branch.</div>
+                <div class="card-head orange">Timetable (E2E)</div>
+                <div class="card-body">
+                  <div class="e2e-flow" style="margin:0">
+                    <div class="e2e-row"><span>Build</span><span>Periods, subjects, rooms per class/section.</span></div>
+                    <div class="e2e-row"><span>Publish</span><span>Teachers see daily/weekly view; students/parents see schedule.</span></div>
+                    <div class="e2e-row"><span>Use</span><span>Homework &amp; exam planning reference same slots.</span></div>
+                    <div class="e2e-row"><span>Change</span><span>Edit once → whole branch sees update.</span></div>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -313,11 +363,11 @@
             </div>
           </header>
           <div class="slide-body">
-            <p class="lead">These modules manage school calendar communication so parents and staff are not surprised by closures, celebrations, or approved absences.</p>
+            <div class="grasp-point"><strong>Key grasp</strong> Calendar items are not static dates — each can trigger audience-based alerts so parents know before the day arrives.</div>
             <div class="grid grid-3">
-              <div class="card"><div class="card-head navy">Holiday Alerts</div><div class="card-body">Create holidays on a calendar, publish them to the branch, and notify parents through SMS/WhatsApp or in-app alerts before the holiday starts.</div></div>
-              <div class="card"><div class="card-head blue">Events</div><div class="card-body">Plan school programs and upcoming activities. Staff can see what is coming next and communicate event details on time.</div></div>
-              <div class="card"><div class="card-head orange">Leaves</div><div class="card-body">Students and teachers request leave. Approvers update status. Leave history stays attached to the person for attendance accuracy.</div></div>
+              <div class="card"><div class="card-head navy">Holidays</div><div class="card-body"><strong>E2E:</strong> Add to branch calendar → publish → SMS/WhatsApp/in-app to parents.<ul class="compact"><li>Advance alerts before closure</li><li>Visible in parent timeline</li></ul></div></div>
+              <div class="card"><div class="card-head blue">Events</div><div class="card-body"><strong>E2E:</strong> Create event → target grades/groups → staff &amp; parent awareness.<ul class="compact"><li>Sports day, exams, PTM scheduling</li><li>Linked to notification center</li></ul></div></div>
+              <div class="card"><div class="card-head orange">Leaves</div><div class="card-body"><strong>E2E:</strong> Request → approver action → attendance reflects approved leave.<ul class="compact"><li>Student &amp; teacher leave types</li><li>History on profile for audits</li></ul></div></div>
             </div>
           </div>
           <footer class="slide-footer">
@@ -337,12 +387,16 @@
             </div>
           </header>
           <div class="slide-body">
-            <p class="lead card-highlight">BigBridz communication means: create a message once, choose the audience, preview it, then deliver through the right channel — and track delivery.</p>
+            <div class="grasp-point"><strong>Key grasp</strong> Compose once → preview recipients → send on the right channel → read delivery logs. Same pattern for SMS, WhatsApp, and in-app.</div>
+            <div class="e2e-flow">
+              <div class="e2e-row"><span>Compose</span><span>Write message; pick roles, classes, groups, or custom list.</span></div>
+              <div class="e2e-row"><span>Preview</span><span>See exact parents/students; #tags# fill name, fee, class, etc.</span></div>
+              <div class="e2e-row"><span>Send</span><span>Route to notification center, SMS gateway, or Twilio WhatsApp queue.</span></div>
+              <div class="e2e-row"><span>Track</span><span>Logs, resend failed, webhook status for WhatsApp.</span></div>
+            </div>
             <div class="grid grid-2">
-              <div class="card"><div class="card-head blue">In-app Notification Center</div><div class="card-body">Staff see alerts inside the product. Admins can compose notifications for roles or selected users.</div></div>
-              <div class="card"><div class="card-head orange">Campaigns</div><div class="card-body">Reusable notification campaigns for fee dues, exam reminders, or school announcements.</div></div>
-              <div class="card"><div class="card-head navy">Bulk SMS</div><div class="card-body">Branch SMS gateway + templates with #tags#. Preview recipients, then send personalized SMS.</div></div>
-              <div class="card"><div class="card-head blue">WhatsApp Bulk</div><div class="card-body">Same audience/template model via Twilio WhatsApp, with queue logs, resend, and status webhooks.</div></div>
+              <div class="card"><div class="card-head blue">In-app</div><div class="card-body">Staff inbox; compose to roles/users; campaigns for recurring fee/exam nudges.</div></div>
+              <div class="card"><div class="card-head orange">SMS &amp; WhatsApp</div><div class="card-body">Branch templates, bulk send, personalized tokens, full audit trail.</div></div>
             </div>
           </div>
           <footer class="slide-footer">
@@ -362,13 +416,14 @@
             </div>
           </header>
           <div class="slide-body">
-            <p class="lead">Finance starts with fee definitions, then becomes student dues, then payments and reports. The same student profile links to fee statements and invoices.</p>
-            <div class="steps cols-5">
-              <div class="step"><span class="num">1</span><h4>Define</h4><p>Create fee types such as tuition, transport, library.</p></div>
-              <div class="step"><span class="num">2</span><h4>Structure</h4><p>Set amounts by grade / academic year / branch.</p></div>
-              <div class="step"><span class="num">3</span><h4>Due</h4><p>Generate outstanding dues per student; waive when needed.</p></div>
-              <div class="step"><span class="num">4</span><h4>Collect</h4><p>Record payments and produce invoices/receipts.</p></div>
-              <div class="step"><span class="num">5</span><h4>Report</h4><p>Download fee statement PDF and review accounts/transactions.</p></div>
+            <div class="grasp-point"><strong>Key grasp</strong> Every rupee links to the student profile — dues, payments, waivers, and PDF statements stay in one financial thread per child.</div>
+            <div class="e2e-flow">
+              <div class="e2e-row"><span>Define</span><span>Fee types: tuition, transport, library, exam, etc.</span></div>
+              <div class="e2e-row"><span>Structure</span><span>Amounts by grade, year, branch; optional transport link.</span></div>
+              <div class="e2e-row"><span>Due</span><span>Auto/outstanding dues per student; waive or adjust with permission.</span></div>
+              <div class="e2e-row"><span>Collect</span><span>Cash/online entry → receipt/invoice → accounts updated.</span></div>
+              <div class="e2e-row"><span>Share</span><span>Fee statement PDF for parents; admin collection reports.</span></div>
+              <div class="e2e-row"><span>Promote</span><span>Promotion can include fee settlement preview before year rollover.</span></div>
             </div>
           </div>
           <footer class="slide-footer">
@@ -388,13 +443,19 @@
             </div>
           </header>
           <div class="slide-body">
-            <div class="steps cols-5">
-              <div class="step"><span class="num">1</span><h4>Plan terms</h4><p>Create exam terms for the academic year (for example Midterm / Final).</p></div>
-              <div class="step"><span class="num">2</span><h4>Schedule</h4><p>Define exam schedule by subject, date, and class/section.</p></div>
-              <div class="step"><span class="num">3</span><h4>Enter marks</h4><p>Teachers enter marks for each student and subject.</p></div>
-              <div class="step"><span class="num">4</span><h4>Analyze</h4><p>View results and exam statistics for the class.</p></div>
-              <div class="step"><span class="num">5</span><h4>Share PDF</h4><p>Download student progress card PDF for parents.</p></div>
+            <div class="grasp-point"><strong>Key grasp</strong> Exam data flows from planning → marks entry → analytics → parent-ready progress-card PDF — no separate report card spreadsheet.</div>
+            <div class="e2e-flow">
+              <div class="e2e-row"><span>Plan</span><span>Exam terms (Midterm, Final) for academic year.</span></div>
+              <div class="e2e-row"><span>Schedule</span><span>Subject-wise dates per class/section; visible to teachers.</span></div>
+              <div class="e2e-row"><span>Marks</span><span>Teacher enters per student/subject; validation by role.</span></div>
+              <div class="e2e-row"><span>Analyze</span><span>Class results &amp; statistics for academic review.</span></div>
+              <div class="e2e-row"><span>Deliver</span><span>Progress-card PDF download/share to parents.</span></div>
             </div>
+            <h4 class="section-label">Features included</h4>
+            <ul class="compact" style="font-size:0.85rem;padding-left:1.1rem">
+              <li>Terms, schedules, marks, progress cards in one module chain</li>
+              <li>Uses same student, subject &amp; grade structure as timetable</li>
+            </ul>
           </div>
           <footer class="slide-footer">
             <img class="footer-logo" src="assets/logo.jpg" alt="" />
@@ -413,36 +474,31 @@
             </div>
           </header>
           <div class="slide-body">
+            <div class="grasp-point"><strong>Key grasp</strong> Campus ops modules share the student profile: route assignment, book issues, and ID scans all resolve to the same child record.</div>
             <div class="bullet-cols three">
               <div>
-                <h4>Transport</h4>
-                <ul>
-                  <li>Define routes, stops, vehicles, and drivers.</li>
-                  <li>Assign students to routes.</li>
-                  <li>Run trips with live boarding.</li>
-                  <li>Track vehicles and open driver portal.</li>
-                  <li>Link transport fees where needed.</li>
-                </ul>
+                <h4>Transport E2E</h4>
+                <dl class="module-features">
+                  <dt>Setup</dt><dd>Routes, stops, vehicles, drivers, student-route assignment.</dd>
+                  <dt>Daily</dt><dd>Live boarding/trips; driver portal; vehicle tracking.</dd>
+                  <dt>Finance</dt><dd>Transport fee type linked to assigned route.</dd>
+                </dl>
               </div>
               <div>
-                <h4>Library</h4>
-                <ul>
-                  <li>Maintain catalog, copies, and shelves.</li>
-                  <li>Issue, return, renew books.</li>
-                  <li>Handle reservations and fines.</li>
-                  <li>Run stock audits and procurement.</li>
-                  <li>Send overdue reminders.</li>
-                </ul>
+                <h4>Library E2E</h4>
+                <dl class="module-features">
+                  <dt>Catalog</dt><dd>Books, copies, shelves, procurement.</dd>
+                  <dt>Circulate</dt><dd>Issue, return, renew, reservations.</dd>
+                  <dt>Control</dt><dd>Fines, stock audit, overdue SMS/reminders.</dd>
+                </dl>
               </div>
               <div>
-                <h4>ID Cards</h4>
-                <ul>
-                  <li>Issue student identity cards.</li>
-                  <li>Verify cards at the desk.</li>
-                  <li>Print PDF cards.</li>
-                  <li>Track scans and status (active/lost).</li>
-                  <li>Students can view their own card.</li>
-                </ul>
+                <h4>ID Card E2E</h4>
+                <dl class="module-features">
+                  <dt>Issue</dt><dd>Generate card from student profile; print PDF.</dd>
+                  <dt>Verify</dt><dd>Desk scan; active/lost status.</dd>
+                  <dt>Access</dt><dd>Student/parent view own card in portal.</dd>
+                </dl>
               </div>
             </div>
           </div>
@@ -463,13 +519,14 @@
             </div>
           </header>
           <div class="slide-body">
-            <p class="lead">Not every user should see every screen. BigBridz uses roles and permissions on both frontend and backend so access is consistent and auditable.</p>
-            <div class="grid grid-2">
-              <div class="card"><div class="card-head navy">Roles</div><div class="card-body">SuperAdmin, BranchAdmin, Teacher, Staff — each role opens only the modules needed for that job.</div></div>
-              <div class="card"><div class="card-head blue">Permissions</div><div class="card-body">Fine actions like fees.collect or assignments.create are checked before a button or API call succeeds.</div></div>
-              <div class="card"><div class="card-head orange">Branch scope</div><div class="card-body">Users work inside allowed branches, so one campus cannot accidentally change another campus data.</div></div>
-              <div class="card"><div class="card-head navy">Audit trail</div><div class="card-body">Important actions are logged. Soft-delete and restore protect against accidental data loss.</div></div>
+            <div class="grasp-point"><strong>Key grasp</strong> Security is end-to-end: UI hides buttons you cannot use, API blocks unauthorized calls, and audit shows who did what.</div>
+            <div class="e2e-flow">
+              <div class="e2e-row"><span>Login</span><span>JWT/token; role loads allowed modules only (Angular guards).</span></div>
+              <div class="e2e-row"><span>Action</span><span>Permission keys e.g. fees.collect, assignments.create checked in UI + Laravel.</span></div>
+              <div class="e2e-row"><span>Scope</span><span>Branch boundary — users cannot cross campus data.</span></div>
+              <div class="e2e-row"><span>Audit</span><span>Log critical changes; soft-delete &amp; restore records.</span></div>
             </div>
+            <p class="lead" style="margin-top:0.5rem;font-size:0.88rem">Roles: SuperAdmin, BranchAdmin, Teacher, Staff — each maps to a least-privilege module set.</p>
           </div>
           <footer class="slide-footer">
             <img class="footer-logo" src="assets/logo.jpg" alt="" />
@@ -488,47 +545,35 @@
             </div>
           </header>
           <div class="slide-body">
+            <div class="grasp-point"><strong>Key grasp</strong> Verified demo scope — every item below is a live module chain, not a slide bullet only.</div>
             <div class="bullet-cols three">
               <div>
-                <h4>Academic Core</h4>
+                <h4>Academic Core (E2E)</h4>
                 <ul>
-                  <li>Admissions &amp; student profiles</li>
-                  <li>Teachers &amp; departments</li>
-                  <li>Grades, sections, subjects</li>
-                  <li>Student groups</li>
-                  <li>Attendance + absentee notify</li>
-                  <li>Homework / assignments</li>
-                  <li>Timetable</li>
-                  <li>Exams, marks, progress cards</li>
-                  <li>Promotions with fee handling</li>
+                  <li><strong>Admit → profile</strong> → groups → ID</li>
+                  <li><strong>Timetable</strong> → attendance → absentee notify</li>
+                  <li><strong>Homework</strong> → submit → teacher review</li>
+                  <li><strong>Exams</strong> → marks → progress-card PDF</li>
+                  <li><strong>Promote</strong> with fee preview &amp; rollback</li>
                 </ul>
               </div>
               <div>
-                <h4>Finance &amp; Ops</h4>
+                <h4>Finance &amp; Ops (E2E)</h4>
                 <ul>
-                  <li>Fee types &amp; structures</li>
-                  <li>Dues, collect, waive</li>
-                  <li>Invoices &amp; accounts</li>
-                  <li>Fee statement PDF</li>
-                  <li>Transport + live tracking</li>
-                  <li>Driver portal</li>
-                  <li>Library catalog to fines</li>
-                  <li>ID card issue/verify/print</li>
-                  <li>Branch transfers</li>
+                  <li><strong>Fees:</strong> type → due → collect → PDF</li>
+                  <li><strong>Transport:</strong> route → boarding → track</li>
+                  <li><strong>Library:</strong> catalog → issue → fine</li>
+                  <li><strong>ID:</strong> issue → scan → print</li>
+                  <li><strong>Branch transfer</strong> with audit</li>
                 </ul>
               </div>
               <div>
-                <h4>Communication &amp; Control</h4>
+                <h4>Comms &amp; Control (E2E)</h4>
                 <ul>
-                  <li>Holiday calendar + alerts</li>
-                  <li>Events &amp; leaves</li>
-                  <li>Notification center</li>
-                  <li>Compose + campaigns</li>
-                  <li>Bulk SMS templates/send</li>
-                  <li>WhatsApp bulk + logs</li>
-                  <li>Dashboard &amp; global search</li>
-                  <li>Imports / exports</li>
-                  <li>Roles, permissions, audit</li>
+                  <li><strong>Calendar:</strong> holiday/event/leave → alert</li>
+                  <li><strong>Notify</strong> + campaigns + SMS + WhatsApp logs</li>
+                  <li><strong>Dashboard</strong> + global search + import/export</li>
+                  <li><strong>Roles/permissions</strong> on UI + API + audit</li>
                 </ul>
               </div>
             </div>

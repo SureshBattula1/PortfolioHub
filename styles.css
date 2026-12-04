@@ -822,3 +822,82 @@ body.menu-open {
     display: none;
   }
 }
+
+/* Grasp points & end-to-end module detail */
+.grasp-point {
+  background: linear-gradient(90deg, rgba(240, 122, 26, 0.15), rgba(255, 255, 255, 0.95));
+  border-left: 4px solid var(--orange);
+  border-radius: var(--radius);
+  padding: 0.65rem var(--gap);
+  margin-bottom: var(--gap);
+  font-size: clamp(0.8rem, 1.9vw, 0.92rem);
+  line-height: 1.45;
+}
+
+.grasp-point strong {
+  display: block;
+  color: var(--navy);
+  font-size: clamp(0.82rem, 2vw, 0.95rem);
+  margin-bottom: 0.25rem;
+}
+
+.e2e-flow {
+  display: grid;
+  gap: 0.35rem;
+  margin: var(--gap) 0;
+}
+
+.e2e-row {
+  display: grid;
+  grid-template-columns: minmax(4.5rem, 5.5rem) 1fr;
+  gap: 0.5rem;
+  align-items: start;
+  background: #fff;
+  border-radius: 8px;
+  padding: 0.45rem 0.6rem;
+  box-shadow: var(--shadow);
+  font-size: clamp(0.72rem, 1.75vw, 0.85rem);
+  line-height: 1.4;
+}
+
+.e2e-row span:first-child {
+  font-weight: 700;
+  color: var(--blue);
+  text-transform: uppercase;
+  font-size: 0.65rem;
+  letter-spacing: 0.03em;
+  padding-top: 0.1rem;
+}
+
+.card-body ul.compact,
+.compare-col ul,
+.bullet-cols ul {
+  margin: 0.35rem 0 0;
+}
+
+.card-body ul.compact li {
+  margin-top: 0.25rem;
+}
+
+.module-features {
+  margin-top: 0.5rem;
+  font-size: clamp(0.75rem, 1.8vw, 0.88rem);
+  line-height: 1.45;
+}
+
+.module-features dt {
+  font-weight: 700;
+  color: var(--navy);
+  margin-top: 0.35rem;
+}
+
+.module-features dd {
+  margin: 0.15rem 0 0 0;
+  color: var(--slate);
+}
+
+.slide-body h4.section-label {
+  margin: 0.5rem 0 0.35rem;
+  color: var(--navy);
+  font-size: clamp(0.85rem, 2vw, 0.95rem);
+}
