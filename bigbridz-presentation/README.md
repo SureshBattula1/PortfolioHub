@@ -1,6 +1,29 @@
 # BigBridz School Management — Responsive Demo Deck
 
-This folder is a **responsive HTML version** of the BigBridz School Management explained demo (18 slides). PowerPoint uses fixed positions, so cards and columns often misalign on phones, tablets, and different laptop resolutions. This deck uses CSS Grid and fluid typography so layout stays clear on:
+## PowerPoint (download this)
+
+**File:** [`BigBridz_School_Management_Demo_Responsive.pptx`](./BigBridz_School_Management_Demo_Responsive.pptx)
+
+Rebuilt 18-slide **`.pptx`** with layout fixes for different screens and projectors:
+
+- **16:9 widescreen** with consistent safe margins
+- **2×2 role cards** instead of four tight columns (scales better when PowerPoint shrinks the slide)
+- **Wrapped text** in all boxes so content does not clip on smaller displays
+- Same BigBridz colors, logo, and copy as your original deck
+
+Regenerate after edits:
+
+```bash
+python3 build_pptx.py
+```
+
+Your original upload is kept as `BigBridz_School_Management_Demo_Presentation.pptx` for reference.
+
+---
+
+## Optional: web deck for phones
+
+This folder also has a **responsive HTML version** for browser viewing on phones. PowerPoint uses fixed positions, so cards and columns often misalign on phones, tablets, and different laptop resolutions. The web deck uses CSS Grid and fluid typography so layout stays clear on:
 
 - **Mobile** (under 640px) — single column, scrollable slide body
 - **Laptop / tablet** (640px–1023px) — 2-column grids where appropriate
