@@ -19,13 +19,13 @@ Open **http://localhost:8765**
 - Use **↓ PPT** to download the PowerPoint file
 - **Add to Home Screen** (Safari/Chrome) for full-screen viewing
 
-## GitHub Pages
+## Preview on GitHub (phone + laptop)
 
-Enable **Settings → Pages → GitHub Actions** (workflow in `.github/workflows/`).
+See **[PREVIEW.md](./PREVIEW.md)** — enable Pages once, then open:
 
-Public URL after rename to `school-management-demo-ppt`:
+**https://sureshbattula1.github.io/PortfolioHub/**
 
-`https://SureshBattula1.github.io/school-management-demo-ppt/`
+(Private repo: sign in to GitHub to view.)
 
 ## Repository rename
 
